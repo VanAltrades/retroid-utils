@@ -1,0 +1,73 @@
+{
+  "lastUpdated": "2026-12-29",
+  "emulators": {
+    "retroarch": {
+      "version": "1.19.1",
+      "source": "play_store",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.retroarch",
+      "apkUrl": "https://buildbot.libretro.com/stable/1.19.1/android/RetroArch_aarch64.apk",
+      "description": "Multi-system emulator with cores for GBA, SNES, NES, Genesis, GB/GBC, and more"
+    },
+    "duckstation": {
+      "version": "latest",
+      "source": "play_store",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.github.stenzek.duckstation",
+      "description": "PlayStation 1 emulator with high accuracy and performance"
+    },
+    "aethersx2": {
+      "version": "discontinued",
+      "note": "No longer maintained; use NetherSX2 instead",
+      "apkUrl": null,
+      "description": "PlayStation 2 emulator (discontinued)"
+    },
+    "nethersx2": {
+      "version": "1.9-patch3",
+      "source": "github",
+      "githubUrl": "https://github.com/Flavor-Labs/nethersx2-patch/releases",
+      "description": "PlayStation 2 emulator, community continuation of AetherSX2"
+    },
+    "dolphin": {
+      "version": "5.0-21264",
+      "source": "play_store",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu",
+      "description": "GameCube and Wii emulator"
+    },
+    "dolphin_mmjr": {
+      "version": "2.0",
+      "source": "github",
+      "githubUrl": "https://github.com/Bankaimaster999/Dolphin-MMJR2/releases",
+      "description": "Dolphin fork optimized for Android performance"
+    },
+    "ppsspp": {
+      "version": "1.17.1",
+      "source": "play_store",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp",
+      "description": "PlayStation Portable emulator"
+    },
+    "mupen64plus_fz": {
+      "version": "3.0.330",
+      "source": "play_store",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita",
+      "description": "Nintendo 64 emulator"
+    },
+    "drastic": {
+      "version": "paid",
+      "source": "play_store",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.dsemu.drastic",
+      "description": "Nintendo DS emulator (paid, best performance)"
+    },
+    "lime3ds": {
+      "version": "2118.3",
+      "source": "github",
+      "githubUrl": "https://github.com/Lime3DS/Lime3DS/releases",
+      "description": "Nintendo 3DS emulator"
+    },
+    "esde": {
+      "version": "3.0.3",
+      "source": "website",
+      "websiteUrl": "https://es-de.org/#Download",
+      "apkUrl": "https://es-de.org/downloads/stable/EmulationStation-DE-3.0.3-Android.apk",
+      "description": "EmulationStation Desktop Edition - game frontend"
+    }
+  }
+}

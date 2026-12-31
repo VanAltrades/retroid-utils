@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<!--
+    ES-DE Custom Find Rules Example
+    
+    This file allows you to define custom emulator/application paths for ES-DE.
+    Copy this file to your ES-DE config directory and rename to es_find_rules.xml
+    
+    Android ES-DE config location:
+    /storage/emulated/0/ES-DE/custom_systems/es_find_rules.xml
+    
+    See ES-DE documentation for full syntax.
+-->
+<rules>
+    <!-- Example: Custom path for NetherSX2 -->
+    <!--
+    <emulator name="NETHERSX2">
+        <rule type="androidpackage">
+            <entry>xyz.aethersx2.android</entry>
+        </rule>
+    </emulator>
+    -->
+    
+    <!-- Example: Custom path for Dolphin MMJR -->
+    <!--
+    <emulator name="DOLPHIN_MMJR">
+        <rule type="androidpackage">
+            <entry>org.mm.jr.dolphinemu</entry>
+        </rule>
+    </emulator>
+    -->
+</rules>
