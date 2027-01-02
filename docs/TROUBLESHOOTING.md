@@ -256,6 +256,16 @@ Common issues and solutions for Retroid Pocket Flip 2 Android emulation.
 - Lower resolution
 - Some games just run poorly
 
+### Docked: HDMI video works but audio from handheld
+
+**Symptom:** TV shows the game; speakers on the Flip 2 still play sound.
+
+**Solutions:**
+- **Settings → Handheld Settings → Connect TV** → set **Please select the sound output when connected to DP** to external / DisplayPort (not internal speakers). See [DOCK-QOL.md](DOCK-QOL.md).
+- Unplug **USB controllers from the dock hub** and use **Bluetooth** for the pad (USB audio on hubs can hijack routing).
+- Try another dock, USB-C adapter, or HDMI cable if routing stays on speakers despite the setting.
+- PC diagnostic (USB/wireless debugging): `.\scripts\windows\Test-RetroidDockConnection.ps1`
+
 ### Audio crackling/stuttering
 
 **Symptom:** Sound pops, crackles, or desyncs

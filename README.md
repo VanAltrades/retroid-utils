@@ -80,7 +80,10 @@ Follow the guides in `/docs`:
 - [EMULATORS.md](docs/EMULATORS.md) - Install and configure emulators
 - [CONTROLLER-SETUP.md](docs/CONTROLLER-SETUP.md) - Disable touch overlays, configure physical controls
 - [SAVE-IMPORT.md](docs/SAVE-IMPORT.md) - Import your ROCKNIX saves to each emulator
-- [DOCKED-CONTROLLERS.md](docs/DOCKED-CONTROLLERS.md) - Use external USB/Bluetooth controllers when docked
+- [PERIODIC-SAVE-BACKUP.md](docs/PERIODIC-SAVE-BACKUP.md) - Back up saves from the Android microSD to your PC
+- [DOCK-QOL.md](docs/DOCK-QOL.md) - Dock checklist: HDMI audio on TV + external controllers as Player 1
+- [DOCKED-CONTROLLERS.md](docs/DOCKED-CONTROLLERS.md) - Per-emulator controller mapping when docked
+- [MANTIS-CONTROLLER.md](docs/MANTIS-CONTROLLER.md) - Retro Fighters Mantis pairing on Retroid (+ Mantis app appendix)
 - [ES-DE-SETUP.md](docs/ES-DE-SETUP.md) - Set up ES-DE/Daijishō frontend
 - [OPENABL.md](docs/OPENABL.md) - Configure boot options
 
@@ -94,7 +97,9 @@ retroid-utils/
 │   │   ├── Backup-RocknixStorage.ps1   # Backup verification & guidance
 │   │   ├── Format-MicroSD.ps1          # Format SD as exFAT
 │   │   ├── Copy-ToMicroSD.ps1          # Copy library to SD
-│   │   └── Find-SaveFiles.ps1          # Scan and report save file locations
+│   │   ├── Find-SaveFiles.ps1          # Scan and report save file locations
+│   │   ├── Backup-RetroidSaves.ps1     # Back up saves from Android microSD to PC
+│   │   └── Test-RetroidDockConnection.ps1  # ADB dock audio/gamepad diagnostics
 │   └── linux/
 │       ├── backup-storage.sh           # Backup commands for Linux
 │       ├── organize-roms.sh            # ROM organization helper
@@ -105,8 +110,11 @@ retroid-utils/
 │   ├── ROCKNIX-TO-ANDROID.md           # Migration guide
 │   ├── EMULATORS.md                    # Emulator download/config
 │   ├── CONTROLLER-SETUP.md             # Disable touch overlays
-│   ├── DOCKED-CONTROLLERS.md           # External controller setup
+│   ├── DOCK-QOL.md                     # Dock HDMI audio + controller strategy
+│   ├── DOCKED-CONTROLLERS.md           # Per-emulator docked controller setup
+│   ├── MANTIS-CONTROLLER.md            # Retro Fighters Mantis controller pairing
 │   ├── SAVE-IMPORT.md                  # Import saves to emulators
+│   ├── PERIODIC-SAVE-BACKUP.md         # Android microSD save backups
 │   ├── ES-DE-SETUP.md                  # ES-DE/Daijishō configuration
 │   ├── OPENABL.md                      # Boot configuration
 │   └── TROUBLESHOOTING.md              # Common issues
@@ -124,6 +132,8 @@ retroid-utils/
 | `Format-MicroSD.ps1` | Formats microSD as exFAT with safety confirmation |
 | `Copy-ToMicroSD.ps1` | Copies organized library to microSD, excluding specified systems |
 | `Find-SaveFiles.ps1` | Scans for save files and prints summary with import instructions |
+| `Backup-RetroidSaves.ps1` | Inventories ROM systems and backs up saves from the Android microSD |
+| `Test-RetroidDockConnection.ps1` | Read-only ADB report for dock audio routing and gamepads |
 
 ### Linux (Bash)
 

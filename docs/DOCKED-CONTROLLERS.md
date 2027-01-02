@@ -2,6 +2,8 @@
 
 This guide explains how to configure external USB or Bluetooth controllers as the primary input when your Retroid Pocket Flip 2 is docked or connected to a TV.
 
+**Start here for the full dock picture (HDMI audio + controller strategy):** [DOCK-QOL.md](DOCK-QOL.md)
+
 ## The Problem
 
 When you dock your Retroid and connect an external controller:
@@ -9,9 +11,17 @@ When you dock your Retroid and connect an external controller:
 - The Retroid's built-in controls remain **Player 1**
 - You want the external controller to be **Player 1**
 
-## Solution Overview
+## Solution tiers (pick one workflow)
 
-Each emulator handles controller priority differently. You'll need to configure this per-emulator.
+| Priority | Approach | When to use |
+|----------|----------|-------------|
+| **Best overall** | **[DockPad](https://github.com/Adonzin/DockPad)** | External pad acts as built-in input — keep handheld emulator configs; test on Flip 2 |
+| **Quick toggle** | Notification shade **controller off** or **Handheld Settings → Input → Input Control** | No extra app; may still need emulator device pick once |
+| **Manual** | Per-emulator tables below | DuckStation auto-map, RetroArch profiles, etc. |
+| **Retro Fighters Mantis BT** | [MANTIS-CONTROLLER.md](MANTIS-CONTROLLER.md) | Pair with **Circle + Home** (green); emulators still need DockPad or P1 mapping |
+| **Experimental** | [padshift](https://github.com/hamadrehman/padshift) (RP5-focused) | Only if DockPad does not work for you |
+
+If you only read one section for docked couch play, use **DockPad** + the checklist in [DOCK-QOL.md](DOCK-QOL.md). The rest of this file is the **per-emulator manual** path (Tier 3).
 
 ---
 
@@ -151,12 +161,11 @@ Some controller priority issues can be resolved at the Android level.
 3. Connect external controller first
 4. It may now register as Player 1
 
-### Retroid-Specific Settings
+### Retroid-specific settings (Flip 2)
 
-Some Retroid devices have:
-- **Settings → Retroid Settings → Controller Mode**
-- Options to disable internal controls when docked
-- Check your device's documentation
+- **Quick Settings** (notification shade): toggle to **disable internal / handheld controls** when docked — often the fastest fix for Player 1 on an external pad.
+- **Settings → Handheld Settings → Input → Input Control** — disable joystick, handle test, calibration ([manual](https://www.notice-facile.com/en/manual/2761070/retroid+pocket+flip+2)).
+- Older docs may say **Retroid Settings**; on Flip 2 Android 13 this is **Handheld Settings** under the main Settings app.
 
 ---
 
